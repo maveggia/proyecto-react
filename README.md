@@ -43,31 +43,6 @@ Incluye:
 
 -------------------
 
-## 🗂️ Estructura del Proyecto
-
-src/
-├─ components/
-├─ context/
-│ └─ AuthContext.jsx
-├─ pages/
-│ ├─ Home.jsx
-│ ├─ Login.jsx
-│ ├─ Register.jsx
-│ ├─ AdminPanel.jsx
-│ ├─ AdminProducts.jsx
-│ ├─ EditProduct.jsx
-├─ products/
-│ ├─ ProductCard.jsx
-│ └─ Cart.jsx
-├─ services/
-│ └─ api.js
-├─ App.jsx
-├─ index.jsx
-├─ App.css
-└─ index.css
-
--------------------
-
 ## 📥 Instalación
 
 1. Clonar el repositorio:
